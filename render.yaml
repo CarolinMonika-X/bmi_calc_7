@@ -1,0 +1,11 @@
+# Render manifest to deploy this Vite React app as a static site
+# Render will run the buildCommand, then serve files from publishPath.
+services:
+  - type: static_site
+    name: bmi-calculator
+    repo: https://github.com/CarolinMonika-X/bmi_calc_7.git
+    branch: main
+    buildCommand: npm ci && npm run build
+    publishPath: dist
+    # autoDeploy: true  # uncomment if you want automatic deploys on each push
+    plan: free
