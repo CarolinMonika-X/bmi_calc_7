@@ -7,5 +7,5 @@ services:
     branch: main
     buildCommand: npm ci && npm run build
     publishPath: dist
-  autoDeploy: true
+    autoDeploy: true
     plan: free
